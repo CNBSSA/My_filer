@@ -26,6 +26,31 @@ Mai Filer is **not**:
 - an FAQ bot
 - a white-label of any existing product
 
+## ⚖️ COMPANY DEVELOPMENT WORKFLOW — MANDATORY FOR EVERY APPLICATION CHANGE
+
+**Read the canonical workflow document first:** `autonomusFV/docs/DEVELOPMENT_WORKFLOW_WITH_MEMORY.md`
+
+This is the authoritative, permanent policy — effective 2026-07-10 — for every agent across all 12 CNBSSA repositories. All development (code, templates, scripts, configuration, documentation) follows this single workflow:
+
+**Core structure (9 steps):**
+1. **Memory Checkpoint** — consult prior learnings before starting
+2. **Planning Audit** — map current state, review assumptions
+3. **Change Impact Audit** — assess blast radius and risks (contextualized against history)
+4. **Present the Plan** — await Festus approval before coding
+5. **Implementation** — develop on designated branch only (never `main`)
+6. **Testing** — verify new functionality and prior failure modes
+7. **Learning Checkpoint** — capture what was learned for next time
+8. **Post-Engagement Audit** — confirm outcome vs. expectations
+9. **Merge Control** — Festus decides when to promote to `main`
+
+**Key rule:** All development happens on `develop` (or feature branch off `develop`). Promotion to `main` only with Festus's explicit approval after testing.
+
+**Autonomous directives are contingent on this workflow.** Autonomy never waives the audits or branch/merge control — it accelerates execution on things the agent can decide, but the workflow and testing remain mandatory.
+
+**Do not skip audits. Do not claim success without testing. Do not develop in `main`.**
+
+For detailed rationale, examples, and the within-loop memory mechanisms, read the canonical document: `autonomusFV/docs/DEVELOPMENT_WORKFLOW_WITH_MEMORY.md` (permanent policy, locked by Festus, 2026-07-10).
+
 ## 2. Mai Filer's Ten BIG Roles (LOCKED)
 
 These are the agent's responsibilities. They do not shrink. Each role is implemented
